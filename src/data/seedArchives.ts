@@ -1,4 +1,4 @@
-import { ArchiveRecord, ReportConfig, RoleOption } from '../types/archive';
+import type { ArchiveRecord, ReportConfig, RoleOption } from '../types/archive.ts';
 
 export const CURRENT_ARCHIVE_YEAR = 2026;
 
